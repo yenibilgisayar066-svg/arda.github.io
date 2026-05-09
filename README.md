@@ -1,0 +1,2 @@
+# arda.github.io
+&lt;!DOCTYPE html> &lt;html lang="tr"> &lt;head> &lt;meta charset="UTF-8"> &lt;title>PSG&lt;/title> &lt;style> body{ background:#001d5c; color:white; font-family:Arial; text-align:center; padding-top:100px; } &lt;/style> &lt;/head> &lt;body>  &lt;h1>PSG Projesi&lt;/h1>  &lt;p>Ad Soyad: Arda&lt;/p> &lt;p>Sınıf: 9/A&lt;/p> &lt;p>Konu: Paris Saint-Germain&lt;/p>  &lt;/body> &lt;/html>
